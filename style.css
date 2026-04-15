@@ -1,0 +1,19 @@
+body {
+    background-color: aqua;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: beige;
+}
+
+h2 {
+    color: crimson;
+}
+
+p {
+
+    padding: 10px;
+
+}
